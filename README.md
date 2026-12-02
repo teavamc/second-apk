@@ -9,5 +9,6 @@
 - `second-1.9.3.apk`：versionCode 13 / 1.9.3，下载完成比对版本号，同版本提示已是最新
 - `second-1.9.4.apk`：versionCode 14 / 1.9.4，下载强制 HTTP/1.1 + 3 次重试，修 Connection reset
 - `second-1.9.5.apk`：versionCode 15 / 1.9.5，HttpURLConnection 下载 + AppLog 本地/DSH 附件日志
+- `second-1.9.6.apk`：versionCode 16 / 1.9.6，AppLog 上传补 Origin/Referer/CSRF
 
 均使用同一发布签名，可直接覆盖安装。安装完成后建议删除本仓库。
