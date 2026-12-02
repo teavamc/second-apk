@@ -4,5 +4,6 @@
 
 - `second-1.8.0.apk`：versionCode 9 / 1.8，内置应用内 APK 下载器
 - `second-1.9.0-alpha.apk`：versionCode 10 / 1.9.0，Compose 原生壳
+- `second-1.9.1.apk`：versionCode 11 / 1.9.1，应用内 APK 下载器 + 文件选择器
 
 均使用同一发布签名，可直接覆盖安装。安装完成后建议删除本仓库。
